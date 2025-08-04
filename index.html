@@ -4,40 +4,195 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Luiz Murakami | Websites Profissionais</title>
-  <link rel="stylesheet" href="style.css" />
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+</style>
+  <link rel="stylesheet" href="styles.css" />
+
 </head>
 <body>
-  <header>
-    <div class="logo">Luiz Murakami</div>
+ 
+<header>
+  <div class="logo">
+    <img src="logo3.png">
+  </div>
+
+  <div class="header-content">
     <nav>
-      <ul>
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#vantagens">Vantagens</a></li>
-        <li><a href="#portfolio">Portfólio</a></li>
-        <li><a href="#contato">Contato</a></li>
-        <li><a href="#orcamento">Orçamento</a></li>
+      <ul class="nav">
+        <li><a href="#inicio" data-i18n="menu_inicio">Início</a></li>
+        <li><a href="#beneficios" data-i18n="menu_vantagens">Vantagens</a></li>
+        <li><a href="#portfolio" data-i18n="menu_portfolio">Portfólio</a></li>
+        <li><a href="#contato" data-i18n="menu_contato">Contato</a></li>
       </ul>
     </nav>
-  </header>
+
+    <div class="lang-switcher">
+      <span class="lang-label">Language:</span>
+      <button class="lang-btn" id="current-lang" data-lang="pt">
+        <img src="flags/br.png" alt="PT" />
+      </button>
+      <ul class="lang-menu" id="lang-menu">
+        <li data-lang="pt"><img src="flags/br.png" alt="Português"></li>
+        <li data-lang="en"><img src="flags/gb.png" alt="English"></li>
+        <li data-lang="it"><img src="flags/it.png" alt="Italiano"></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
 
   <section id="inicio" class="hero">
+    <video autoplay muted loop playsinline id="bg-video">
+  <source src="images/video.mp4" type="video/mp4" />
+  Seu navegador não suporta vídeos em background.
+</video>
     <div class="hero-text">
-      <h1>Um site pode transformar seu negócio</h1>
-      <p>Tenha presença online, conquiste clientes e eleve sua marca com um site moderno, rápido e profissional.</p>
-      <a href="#orcamento" class="cta">Solicitar Orçamento</a>
+      <h1 data-i18n="titulo">Um site pode transformar seu negócio</h1>
     </div>
   </section>
 
-  <section id="vantagens" class="section">
-    <h2>Por que seu negócio precisa de um site?</h2>
-    <ul class="vantagens">
-      <li>✅ Credibilidade instantânea</li>
-      <li>✅ Acesso 24/7 aos seus serviços</li>
-      <li>✅ Maior alcance e visibilidade</li>
-      <li>✅ Geração de leads e vendas automatizadas</li>
-    </ul>
-  </section>
+    <div class="hero-image">
+        <p data-i18n="subtitulo">Tenha presença online, conquiste clientes e eleve sua marca com um site moderno, rápido e profissional.</p>
+                <img src="images/phone.png" class="phone" alt="Imagem de um site moderno">
+    </div>
+      <div class="hero-image2">
+        <img src="images/pc.png" class="pc" alt="Imagem de um site moderno">
+        <a href="#contato" class="cta" data-i18n="botao_orcamento">Solicitar Orçamento</a>
+      </div>
+    </div>
 
-  <!-- Outras seções: portfolio, contato etc. -->
+ 
+
+<section id="beneficios" class="benefits-modern">
+  <div class="container">
+    <h2 class="section-title" data-i18n="beneficios_titulo">Por que ter um site?</h2>
+
+    <div class="card-grid">
+      <div class="card">
+        <img src="icons/high-visibility.png" alt="Mais visibilidade">
+        <h3 data-i18n="beneficio_visibilidade">Mais visibilidade</h3>
+        <p data-i18n="beneficio_visibilidade_texto">Seja encontrado no Google 24h por dia e alcance novos públicos.</p>
+      </div>
+      <div class="card">
+        <img src="icons/trust.png" alt="Confiança e autoridade">
+        <h3 data-i18n="beneficio_confianca">Confiança e autoridade</h3>
+        <p data-i18n="beneficio_confianca_texto">Um site transmite profissionalismo e aumenta sua credibilidade.</p>
+      </div>
+      <div class="card">
+        <img src="icons/revenue.png" alt="Mais vendas">
+        <h3 data-i18n="beneficio_vendas">Aumento nas vendas</h3>
+        <p data-i18n="beneficio_vendas_texto">Potencialize seus resultados com um site otimizado para conversões.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title" data-i18n="tipos_titulo">Tipos de projetos</h2>
+
+    <div class="card-grid-project-types">
+      <div class="card2">
+        <h4 data-i18n="tipo_landpage">Landpage</h4>
+        <p data-i18n="tipo_landpage_texto">Página única e impactante para apresentar serviços, agendar, e captar novos clientes.</p>
+      </div>
+      <div class="card2">
+        <h4 data-i18n="tipo_portfolio">Portfólio</h4>
+        <p data-i18n="tipo_portfolio_texto">Perfeito para designers, fotógrafos e freelancers apresentarem seus trabalhos.</p>
+      </div>
+      
+      <div class="card2">
+        <h4 data-i18n="tipo_loja">Loja Virtual</h4>
+        <p data-i18n="tipo_loja_texto">Venda online com uma estrutura segura e visual atraente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="portfolio-section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="portfolio_titulo">Portfólio</h2>
+<div class="project-description">
+        <h3 data-i18n="dogtown_titulo">Cervejaria Dogtown Brew</h3>
+        <p data-i18n="dogtown_descricao">Esse foi meu último trabalho realizado. Um site completo para uma cervejaria artesanal de Ribeirão Preto-SP. Layout moderno, carrossel de produtos, carrinho funcional, animações e interface responsiva. Integração com WhatsApp para agilizar pedidos, solicitar orçamentos e fortalecer o relacionamento com seus clientes. 
+        </p>
+        </div>
+      <div class="mockups">
+        <div class="mockup-desktop">
+            <img src="images/dogtown4.png" alt="Dogtown Brew site desktop">
+          <p>Versão Desktop</p>
+        </div>
+
+        <div class="mockup-mobile">
+            <img src="images/dogtown5.jpeg" alt="Dogtown Brew site mobile">
+          <p>Versão Mobile</p>
+        </div>
+      </div>
+      <a href="https://www.dogtownbrew.com.br/" class="cta2" target="_blank" data-i18n="ver_projeto">Ver projeto</a>
+      
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact-section">
+  <div class="container2">
+    <h2 class="section-title" data-i18n="contato_titulo">Contato</h2>
+    <div class="contact-info">
+      <p>
+        WhatsApp:
+        <a href="https://wa.me/5516981072615" target="_blank" rel="noopener" aria-label="Enviar mensagem no WhatsApp" data-i18n-aria="contato_aria_whatsapp">
+          +55 16 98107-2615
+        </a>
+      </p>
+      <p>
+        Email:
+        <a href="mailto:luiz-murakami@hotmail.com" aria-label="Enviar email" data-i18n-aria="contato_aria_email">
+          luiz-murakami@hotmail.com
+        </a>
+      </p>
+    </div>
+  </div>
+
+<form id="contact-form" class="contact-form" onsubmit="return sendWhatsApp(event)">
+    <label for="message" data-i18n="contato_label_mensagem">Mensagem ( será enviada para o meu Whatsapp )</label>
+    <textarea
+      id="message"
+      name="message"
+      placeholder="Escreva sua mensagem aqui..."
+      data-i18n-placeholder="contato_placeholder_mensagem"
+      required
+    ></textarea>
+    <button type="submit" class="cta3" data-i18n="botao_enviar_mensagem">Enviar Mensagem</button>
+  </form>
+</section>
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <p><strong data-i18n="footer_contato">Contato:</strong></p>
+      <p>Email: <a href="mailto:luiz-murakami@hotmail.com" data-i18n-aria="footer_aria_email" aria-label="Enviar email">luiz-murakami@hotmail.com</a></p>
+      <p>WhatsApp: <a href="https://wa.me/5516981072615" target="_blank" rel="noopener" data-i18n-aria="footer_aria_whatsapp" aria-label="Enviar mensagem no WhatsApp">(16) 98107-2615</a></p>
+    </div>
+
+    <div class="footer-center">
+      <p data-i18n="footer_slogan">“Transformando ideias em presença digital.”</p>
+    </div>
+
+    <div class="footer-right">
+      <p><strong data-i18n="footer_siga_me">Siga-me:</strong></p>
+      <div class="social-icons">
+        <a href="https://github.com/LuizMura" target="_blank" aria-label="GitHub"><img src="icons/github.png" alt="GitHub" /></a>
+        <a href="https://www.linkedin.com/in/luizmura" target="_blank" aria-label="LinkedIn"><img src="icons/linkedin.png" alt="LinkedIn" /></a>
+        <a href="https://www.instagram.com/luizmuracraft/" target="_blank" aria-label="Instagram"><img src="icons/instagram.png" alt="Instagram" /></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer_direitos">&copy; 2025 Luiz Murakami. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
 </body>
+<script src="lang.js"></script>
+<script src="contato.js"></script>
+
 </html>
