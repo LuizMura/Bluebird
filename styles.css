@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #d0d0d0;
+  background: linear-gradient(-45deg, #0a0a0a, #1b2c2b, #162837);
+  background-size: 400% 400%;
+  animation: waveBackground 20s ease infinite;
+}
+
+/* Gradiente animado */
+@keyframes waveBackground {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header flutuante */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(10, 10, 10, 0.8);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #87ceeb; /* azul pastel */
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #87ceeb;
+}
+
+/* Hero section */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 2rem;
+  background: transparent;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #bbbbbb;
+}
+
+.cta {
+  padding: 0.8rem 2rem;
+  background-color: #2c5364;
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.cta:hover {
+  background-color: #1b2c2b;
+}
+
+/* Seção vantagens */
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.vantagens {
+  list-style: none;
+  font-size: 1.2rem;
+  color: #a0f0d0;
+}
+
+.lang-switcher select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  appearance: none;
+  backdrop-filter: blur(4px);
+  transition: background 0.3s;
+}
+
+.lang-switcher select:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.lang-switcher option {
+  background-color: #111;
+  color: #fff;
+  font-size: 1.1rem;
+}
